@@ -2,9 +2,10 @@
 
 <img src="assets/skyline-zh.svg" width="100%" alt="DGJ · 南京上空的漂流少年 · 工业设计、摄影与视频、软件">
 
-# 喜欢摄影、拍片、做软件
+# 喜欢摄影，也&#8288;拍&#8288;视&#8288;频、做&#8288;软&#8288;件。
 
-南师附中 2026 届毕业，现就读于南京理工大学 **工业设计3+1专业**。平时拍校园，也带着相机去旅行。想和室友一起听歌，就写了 DormCast。
+南师附中 2026 届毕业，现就读于南京理工大学 **工业设计3+1专业**。<br>
+平时拍校园，也带着相机去旅行。想和室友一起听歌，就写了 DormCast。
 
 [B 站](https://space.bilibili.com/406960195) · [小红书](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401) · [抖音](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o) · [全部仓库](https://github.com/DrivingGodJ?tab=repositories)
 
@@ -15,24 +16,24 @@
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-zh.svg" alt="宿舍之音 · DormCast" width="440"></a></p>
   <p>连上同一个局域网，手机扫码就能听到电脑的声音。躺在床上也能切歌、调音量。</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">下载 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/DormCast">源码</a></p>
+  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">下载</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/DormCast">源码</a></p>
 </td>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-zh.svg" alt="WorkBuddy QQ Agent 网关" width="440"></a></p>
-  <p>让 WorkBuddy 在 QQ 里读文件、听语音。用桌面端订阅班群通知，汇总后发到私聊。</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">下载 ↗</a> · <a href="https://www.bilibili.com/video/BV1QnpP69EHE/">演示</a></strong> · <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">源码</a></p>
+  <p>WorkBuddy 能读 QQ 文件、听语音。在桌面端订阅班群通知，汇总后发到私聊。</p>
+  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">下载</a>&#8201;·&#8201;<a href="https://www.bilibili.com/video/BV1QnpP69EHE/">演示</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">源码</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-zh.svg" alt="WordDrill · 单词训练器" width="440"></a></p>
   <p>先回想词义，再看选项。认熟的词再练拼写，靠提示答对的词留到下次复习。</p>
-  <p><strong><a href="https://drivinggodj.github.io/word-drill/">开始练习 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/word-drill">源码</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/word-drill/">开始练习 ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/word-drill">源码</a></p>
 </td>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-zh.svg" alt="拾光 · B 站收藏时光机" width="440"></a></p>
   <p>把 B 站公开收藏夹按日期排开。可以找某天存的视频，也能随机翻出四条旧收藏。</p>
-  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">翻翻收藏 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/shiguang-memory">源码</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">翻翻收藏 ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/shiguang-memory">源码</a></p>
 </td>
 </tr>
 </table>

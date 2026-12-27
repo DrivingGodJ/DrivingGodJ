@@ -2,9 +2,9 @@
 
 <img src="assets/skyline-en.svg" width="100%" alt="DGJ · Sonny Boy above Nanjing · Design, photography, film and code">
 
-# I take photos, shoot video and write code.
+# I love photography, film and code.
 
-I graduated from Nanjing Normal University Affiliated High School in 2026 and joined the **Industrial Design 3+1** program at Nanjing University of Science and Technology. I photograph campus life and my travels. I made DormCast so my roommates and I could listen to music together.
+I graduated from Nanjing Normal University Affiliated High School in 2026 and joined the **Industrial Design 3+1** program at Nanjing University of Science and Technology. I photograph campus life and my travels. I built DormCast so my roommates and I could listen to music together.
 
 [Bilibili](https://space.bilibili.com/406960195) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o) · [All repos](https://github.com/DrivingGodJ?tab=repositories)
 
@@ -15,24 +15,24 @@ I graduated from Nanjing Normal University Affiliated High School in 2026 and jo
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-en.svg" alt="DormCast" width="440"></a></p>
   <p>Scan a QR code on the same Wi-Fi to hear your PC on your phone. Skip tracks or change the volume from bed.</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">Get app ↗</a></strong> · <a href="https://github.com/DrivingGodJ/DormCast">Code</a></p>
+  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">App</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/DormCast">Code</a></p>
 </td>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-en.svg" alt="WorkBuddy QQ Agent Gateway" width="440"></a></p>
   <p>WorkBuddy reads files and voice notes in QQ. Subscribe in the desktop app to get class updates in a private chat.</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">Get</a> · <a href="https://www.bilibili.com/video/BV1QnpP69EHE/">Demo</a></strong> · <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">Code</a></p>
+  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">App</a>&#8201;·&#8201;<a href="https://www.bilibili.com/video/BV1QnpP69EHE/">Demo</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-en.svg" alt="WordDrill" width="440"></a></p>
   <p>Recall a word before seeing the choices, then spell it. Words you needed hints for come back for review.</p>
-  <p><strong><a href="https://drivinggodj.github.io/word-drill/">Practice ↗</a></strong> · <a href="https://github.com/DrivingGodJ/word-drill">Code</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/word-drill/">Practice ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/word-drill">Code</a></p>
 </td>
 <td width="50%" valign="top">
   <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-en.svg" alt="Shiguang" width="440"></a></p>
   <p>Find videos in a public Bilibili collection by the day you saved them, or rediscover four at random.</p>
-  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">Explore ↗</a></strong> · <a href="https://github.com/DrivingGodJ/shiguang-memory">Code</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">Explore ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/shiguang-memory">Code</a></p>
 </td>
 </tr>
 </table>
