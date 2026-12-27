@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">DormCast · Shared audio</title>
+  <defs>
+    <clipPath id="panel"><rect width="960" height="540" rx="34"/></clipPath>
+    <linearGradient id="sky" x2="1" y2=".68"><stop stop-color="var(--top)"/><stop offset="1" stop-color="var(--low)"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    <path id="star" d="M0-17Q1-1 15 0Q1 1 0 17Q-1 1-15 0Q-1-1 0-17Z"/>
+  </defs>
+  <style>:root{--ink:#162942;--sub:#306971;--top:#d3faf5;--low:#91dfde;--edge:#254560;--glow:#fffcf2;--dot:#306971}
+@media(prefers-color-scheme:dark){:root{--ink:#f6faff;--sub:#74eed4;--top:#112f43;--low:#1a5968;--edge:#111830;--glow:#74eed4;--dot:#74eed4}.day{display:none}.night{display:inline}}
+
+    text{font-family:'Segoe UI',Arial,'Microsoft YaHei','PingFang SC',sans-serif}
+    .spin{animation:turn 17s linear infinite}.bars rect{animation:pulse 1.65s ease-in-out infinite}@keyframes turn{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{transform:scaleY(.54)}50%{transform:scaleY(1.15)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="540" fill="url(#sky)"/>
+    <circle cx="700" cy="295" r="339" fill="url(#light)"/>
+    <path d="M-10 452Q66 413 135 461Q218 436 281 481Q310 458 366 470Q441 385 530 416Q638 397 685 444Q734 404 796 395Q801 359 876 363Q905 331 990 341V550H-10Z" fill="var(--glow)" opacity=".19"/>
+    <path d="M-9 491Q69 459 158 501Q285 456 369 517Q483 474 568 488Q681 449 806 465Q866 413 966 408V550H-9Z" fill="var(--glow)" opacity=".21"/>
+    <g fill="var(--dot)" opacity=".84">
+      <use href="#star" x="425" y="78"/><use href="#star" x="902" y="295"/><use href="#star" x="869" y="453"/>
+      <circle cx="400" cy="57" r="3.6"/><circle cx="912" cy="268" r="4"/><circle cx="399" cy="253" r="3"/>
+    </g>
+    <text x="62" y="90" fill="var(--sub)" font-size="32" font-weight="600" letter-spacing="0.2">Shared audio</text>
+    <text x="56" y="194" fill="var(--ink)" font-size="78" letter-spacing="-3" font-weight="750">DormCast</text>
+    
+    <g transform="translate(672 282)">
+      <g transform="rotate(11)">
+        <rect x="-190" y="-185" width="390" height="390" rx="45" fill="#0f516d" stroke="var(--edge)" stroke-width="4"/>
+        <rect x="-190" y="-201" width="390" height="390" rx="45" fill="#89ded7" stroke="var(--edge)" stroke-width="4"/>
+        <path d="M-153-178h199M-164-161h63M141 170h25" stroke="#eeffed" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(-10 -4)">
+        <circle r="184" cy="8" fill="#0a263b"/>
+        <circle r="185" fill="#132848" stroke="#102037" stroke-width="5"/>
+        <circle r="92" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="99" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="106" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="113" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="120" fill="none" stroke="#87bbc4" stroke-opacity=".70" stroke-width="2"/><circle r="127" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="134" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="141" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="148" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="155" fill="none" stroke="#87bbc4" stroke-opacity=".70" stroke-width="2"/><circle r="162" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="169" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/><circle r="176" fill="none" stroke="#87bbc4" stroke-opacity=".30" stroke-width="1"/>
+        <g class="spin">
+          <path d="M-175-32A178 178 0 0 1-102-146L0 0ZM175 32A178 178 0 0 1 102 146L0 0Z" opacity=".24" fill="#b5f1f1"/>
+          <path d="M-130 123A179 179 0 0 1-151 95L0 0ZM130-123A179 179 0 0 1 151-95L0 0Z" opacity=".13" fill="#dffffa"/>
+          <circle r="81" fill="#7aead9" stroke="#13253d" stroke-width="7"/>
+          <circle r="63" stroke="#185e65" stroke-width="2" fill="none"/>
+          <path d="M-73 0A73 73 0 0 1 73 0Z" fill="#fff5c5"/>
+          <path d="M-24-49H24M-34-38H34M-17 41H17" stroke="#234159" stroke-width="5"/>
+          <circle r="12" fill="#0d2641" stroke="#ffffff" stroke-width="5"/>
+        </g>
+      </g>
+      <g stroke="#132e47" stroke-linecap="round">
+        <circle cx="169" cy="-122" r="29" fill="#f0fafa" stroke-width="6"/><circle cx="169" cy="-122" r="12" fill="#ec8359"/>
+        <path d="M169-119L148 5Q147 19 136 28L83 73" fill="none" stroke-width="19"/>
+        <path d="M169-119L148 5Q147 19 136 28L83 73" fill="none" stroke="#f5faff" stroke-width="10"/>
+        <rect transform="translate(95 62) rotate(50)" x="-18" y="-28" width="36" height="65" rx="8" fill="#ffac75" stroke-width="5"/>
+      </g>
+    </g>
+    <g transform="translate(248 383)" fill="var(--ink)" class="bars"><rect x="-90" y="-10" width="11" height="20" rx="5" style="animation-delay:-0.00s"/><rect x="-72" y="-22" width="11" height="44" rx="5" style="animation-delay:-0.21s"/><rect x="-54" y="-37" width="11" height="74" rx="5" style="animation-delay:-0.42s"/><rect x="-36" y="-18" width="11" height="36" rx="5" style="animation-delay:-0.63s"/><rect x="-18" y="-57" width="11" height="114" rx="5" style="animation-delay:-0.84s"/><rect x="0" y="-78" width="11" height="156" rx="5" style="animation-delay:-1.05s"/><rect x="18" y="-44" width="11" height="88" rx="5" style="animation-delay:-1.26s"/><rect x="36" y="-21" width="11" height="42" rx="5" style="animation-delay:-0.00s"/><rect x="54" y="-49" width="11" height="98" rx="5" style="animation-delay:-0.21s"/><rect x="72" y="-27" width="11" height="54" rx="5" style="animation-delay:-0.42s"/><rect x="90" y="-12" width="11" height="24" rx="5" style="animation-delay:-0.63s"/></g>
+    <path d="M66 383h42m284 0h47" stroke="var(--ink)" stroke-width="6" opacity=".55" stroke-linecap="round"/>
+    
+  </g>
+</svg>

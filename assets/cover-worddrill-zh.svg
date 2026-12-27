@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">WordDrill · 单词训练器</title>
+  <defs>
+    <clipPath id="panel"><rect width="960" height="540" rx="34"/></clipPath>
+    <linearGradient id="sky" x2="1" y2=".68"><stop stop-color="var(--top)"/><stop offset="1" stop-color="var(--low)"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    <path id="star" d="M0-17Q1-1 15 0Q1 1 0 17Q-1 1-15 0Q-1-1 0-17Z"/>
+  </defs>
+  <style>:root{--ink:#162942;--sub:#2b5e8a;--top:#dcf4ff;--low:#a1cdf8;--edge:#254560;--glow:#fffcf2;--dot:#2b5e8a}
+@media(prefers-color-scheme:dark){:root{--ink:#f6faff;--sub:#94daff;--top:#15294e;--low:#284f83;--edge:#111830;--glow:#94daff;--dot:#94daff}.day{display:none}.night{display:inline}}
+
+    text{font-family:'Segoe UI',Arial,'Microsoft YaHei','PingFang SC',sans-serif}
+    .check{animation:bounce 4.6s ease-in-out alternate infinite}@keyframes bounce{0%,55%,100%{transform:translateY(0)}75%{transform:translateY(-12px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="540" fill="url(#sky)"/>
+    <circle cx="700" cy="295" r="339" fill="url(#light)"/>
+    <path d="M-10 452Q66 413 135 461Q218 436 281 481Q310 458 366 470Q441 385 530 416Q638 397 685 444Q734 404 796 395Q801 359 876 363Q905 331 990 341V550H-10Z" fill="var(--glow)" opacity=".19"/>
+    <path d="M-9 491Q69 459 158 501Q285 456 369 517Q483 474 568 488Q681 449 806 465Q866 413 966 408V550H-9Z" fill="var(--glow)" opacity=".21"/>
+    <g fill="var(--dot)" opacity=".84">
+      <use href="#star" x="425" y="78"/><use href="#star" x="902" y="295"/><use href="#star" x="869" y="453"/>
+      <circle cx="400" cy="57" r="3.6"/><circle cx="912" cy="268" r="4"/><circle cx="399" cy="253" r="3"/>
+    </g>
+    <text x="62" y="90" fill="var(--sub)" font-size="32" font-weight="600" letter-spacing="1.3">单词训练器</text>
+    <text x="56" y="194" fill="var(--ink)" font-size="78" letter-spacing="-3" font-weight="750">WordDrill</text>
+    
+    <g transform="translate(683 270)" stroke="#244264" stroke-width="5" stroke-linejoin="round">
+      <g transform="translate(-59 -9) rotate(-19)">
+        <rect x="-135" y="-189" width="270" height="378" rx="26" fill="#427d9e"/>
+        <rect x="-135" y="-200" width="270" height="378" rx="26" fill="#94c7f6"/>
+        <circle cx="-91" cy="-158" r="12" fill="#e7faff"/>
+      </g>
+      <g transform="translate(3 -8) rotate(2)">
+        <rect x="-135" y="-188" width="270" height="378" rx="26" fill="#d67c54"/>
+        <rect x="-135" y="-199" width="270" height="378" rx="26" fill="#ffbd75"/>
+        <circle cx="-91" cy="-158" r="12" fill="#fff8e0"/>
+      </g>
+      <g transform="translate(55 2) rotate(13)">
+        <rect x="-138" y="-180" width="276" height="383" rx="25" fill="#c0dceb"/>
+        <rect x="-138" y="-196" width="276" height="384" rx="25" fill="#fffbed"/>
+        <circle cx="-99" cy="-154" r="12" fill="#89bde7"/>
+        <path d="M-57-151H102M-104 73H93M-104 99H71M-104 125H22" stroke-linecap="round" stroke="#b2c6d9" stroke-width="7"/>
+        <text x="-7" y="16" font-size="143" letter-spacing="-9" font-family="Georgia,serif" text-anchor="middle" fill="#264667" stroke="none" font-weight="700">Aa</text>
+        <path d="M-91 41Q-12 24 82 39" stroke="#ffa065" stroke-width="10" fill="none"/>
+      </g>
+      <g class="check"><circle cx="144" cy="122" r="63" fill="#48a493"/><circle cx="144" cy="114" r="63" fill="#92f5c8"/>
+      <path d="M114 113l21 21 41-43" fill="none" stroke-width="14" stroke-linecap="round"/></g>
+    </g><g transform="translate(68 354) rotate(-8 33 32)"><rect x="0" y="6" width="69" height="76" rx="13" fill="#3b5271"/><rect width="69" height="75" rx="13" fill="#fff7e6" stroke="#284e73" stroke-width="4"/><text x="34" y="53" text-anchor="middle" fill="#284e73" font-size="44" font-weight="700">F</text></g><g transform="translate(145 354) rotate(3 33 32)"><rect x="0" y="6" width="69" height="76" rx="13" fill="#3b5271"/><rect width="69" height="75" rx="13" fill="#fff7e6" stroke="#284e73" stroke-width="4"/><text x="34" y="53" text-anchor="middle" fill="#284e73" font-size="44" font-weight="700">O</text></g><g transform="translate(222 354) rotate(-3 33 32)"><rect x="0" y="6" width="69" height="76" rx="13" fill="#3b5271"/><rect width="69" height="75" rx="13" fill="#fff7e6" stroke="#284e73" stroke-width="4"/><text x="34" y="53" text-anchor="middle" fill="#284e73" font-size="44" font-weight="700">C</text></g><g transform="translate(299 354) rotate(2 33 32)"><rect x="0" y="6" width="69" height="76" rx="13" fill="#3b5271"/><rect width="69" height="75" rx="13" fill="#fff7e6" stroke="#284e73" stroke-width="4"/><text x="34" y="53" text-anchor="middle" fill="#284e73" font-size="44" font-weight="700">U</text></g><g transform="translate(376 354) rotate(-5 33 32)"><rect x="0" y="6" width="69" height="76" rx="13" fill="#3b5271"/><rect width="69" height="75" rx="13" fill="#fff7e6" stroke="#284e73" stroke-width="4"/><text x="34" y="53" text-anchor="middle" fill="#284e73" font-size="44" font-weight="700">S</text></g>
+  </g>
+</svg>

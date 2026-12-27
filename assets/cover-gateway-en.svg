@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">QQ Agent · WorkBuddy Gateway</title>
+  <defs>
+    <clipPath id="panel"><rect width="960" height="540" rx="34"/></clipPath>
+    <linearGradient id="sky" x2="1" y2=".68"><stop stop-color="var(--top)"/><stop offset="1" stop-color="var(--low)"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    <path id="star" d="M0-17Q1-1 15 0Q1 1 0 17Q-1 1-15 0Q-1-1 0-17Z"/>
+  </defs>
+  <style>:root{--ink:#162942;--sub:#544c96;--top:#f1eaff;--low:#ccbafa;--edge:#254560;--glow:#fffcf2;--dot:#544c96}
+@media(prefers-color-scheme:dark){:root{--ink:#f6faff;--sub:#d1beff;--top:#242247;--low:#514586;--edge:#111830;--glow:#d1beff;--dot:#d1beff}.day{display:none}.night{display:inline}}
+
+    text{font-family:'Segoe UI',Arial,'Microsoft YaHei','PingFang SC',sans-serif}
+    .letter{animation:lift 5.5s ease-in-out infinite}.typing circle{animation:bounce 2.1s ease-in-out infinite}@keyframes lift{0%,100%{transform:translateY(15px)}50%{transform:translateY(-24px)}}@keyframes bounce{0%,55%,100%{transform:translateY(0)}75%{transform:translateY(-12px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="540" fill="url(#sky)"/>
+    <circle cx="700" cy="295" r="339" fill="url(#light)"/>
+    <path d="M-10 452Q66 413 135 461Q218 436 281 481Q310 458 366 470Q441 385 530 416Q638 397 685 444Q734 404 796 395Q801 359 876 363Q905 331 990 341V550H-10Z" fill="var(--glow)" opacity=".19"/>
+    <path d="M-9 491Q69 459 158 501Q285 456 369 517Q483 474 568 488Q681 449 806 465Q866 413 966 408V550H-9Z" fill="var(--glow)" opacity=".21"/>
+    <g fill="var(--dot)" opacity=".84">
+      <use href="#star" x="425" y="78"/><use href="#star" x="902" y="295"/><use href="#star" x="869" y="453"/>
+      <circle cx="400" cy="57" r="3.6"/><circle cx="912" cy="268" r="4"/><circle cx="399" cy="253" r="3"/>
+    </g>
+    <text x="62" y="90" fill="var(--sub)" font-size="32" font-weight="600" letter-spacing="0.2">WorkBuddy Gateway</text>
+    <text x="56" y="194" fill="var(--ink)" font-size="78" letter-spacing="-3" font-weight="750">QQ Agent</text>
+    
+    <g transform="translate(649 307) rotate(-10)" stroke="#2c305a" stroke-linejoin="round" stroke-width="6">
+      <path d="M-205-42L-33-199Q-10-221 15-205L209-48V149Q209 175 178 175H-181Q-209 174-209 148V-38Z" fill="#675fbf"/>
+      <path d="M-200-44L-22-198Q-9-208 10-199L201-46L14 90H-26Z" fill="#9083e2" stroke="none"/>
+      <g class="letter">
+        <g transform="rotate(9)">
+          <rect x="-168" y="-157" width="334" height="235" rx="14" fill="#ffcab6"/>
+          <rect x="-168" y="-167" width="334" height="235" rx="14" fill="#fff8ed"/>
+          <g fill="none" stroke-width="10" stroke-linecap="round"><path d="M-133-121H-36M-133-84H12M-133-51H-5"/>
+          <path d="M92-108l19 19 30-38" stroke="#7260cc"/></g>
+        </g>
+      </g>
+      <path d="M-209-53L-4 61 209-53V141Q209 163 182 163H-180Q-209 163-209 140Z" fill="#c5b8ff"/>
+      <path d="M-205 149L-47 34Q-6 3 31 28L205 149Q200 163 183 163H-182Q-199 163-205 149Z" fill="#e0d9ff"/>
+      <path d="M-167 134L-78 71M117 132H162" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+      <g transform="translate(4 60)"><circle cy="7" r="48" fill="#594a98"/><circle r="48" fill="#ffac83"/>
+      <path d="M0-34Q4-5 33 0Q4 6 0 34Q-6 5-33 0Q-6-6 0-34Z" fill="#fff9ea" stroke="none"/></g>
+    </g>
+    <g transform="rotate(8 776 128)">
+      <path fill="#302958" d="M747 64H855Q892 64 892 101V152Q892 189 855 189H829L791 222L786 189H745Q706 189 706 152V101Q706 64 747 64"/>
+      <path fill="#ffd590" stroke="#302958" stroke-width="6" d="M747 53H855Q892 53 892 90V141Q892 178 855 178H824L788 211L784 178H745Q706 178 706 141V90Q706 53 747 53"/>
+      <g fill="#302958" class="typing"><circle cx="758" cy="117" r="12"/><circle cx="798" cy="117" r="12" style="animation-delay:-1.2s"/><circle cx="838" cy="117" r="12" style="animation-delay:-.9s"/></g>
+    </g>
+    <g transform="translate(198 353) rotate(-8)">
+      <path d="M-140 63Q-18 129 35 20T127 2Q142 48 83 38T164-52" stroke="var(--ink)" stroke-width="5" stroke-dasharray="13 12" fill="none" opacity=".7"/>
+      <g transform="translate(165 -51)" stroke="#363458" stroke-width="5" stroke-linejoin="round">
+        <path d="M-69-12L78-51 21 51-19 12Z" fill="#fff7e4"/><path d="M-17 12L78-51-2 25-14 46Z" fill="#9693e4"/></g>
+    </g>
+  </g>
+</svg>

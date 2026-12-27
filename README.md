@@ -1,66 +1,63 @@
 **简体中文** | [English](README.en.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-zh-dark-breeze.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-zh-light-breeze.svg">
-  <img alt="DGJ · 设计 / 软件 / 影像 · 工业设计3+1" src="assets/hero-zh-light-breeze.svg" width="100%">
-</picture>
+<img src="assets/skyline-zh.svg" width="100%" alt="DGJ · 南京上空的漂流少年 · 工业设计、摄影与视频、软件">
 
-# 喜欢摄影，也拍视频、做软件。
+# 喜欢摄影、拍片、做软件
 
-南京理工大学 **2026 级工业设计3+1专业在读**，南师附中 2026 届毕业。爱好摄影，常拍校园、旅行与日常；也折腾桌面、宿舍和自己会用的小工具。
+南师附中 2026 届毕业，现就读于南京理工大学 **工业设计3+1专业**。平时拍校园，也带着相机去旅行。想和室友一起听歌，就写了 DormCast。
 
-**[B站 / Bilibili](https://space.bilibili.com/406960195)** · **[小红书](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401)** · **[抖音](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o)** · **[全部仓库](https://github.com/DrivingGodJ?tab=repositories)**
+[B 站](https://space.bilibili.com/406960195) · [小红书](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401) · [抖音](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o) · [全部仓库](https://github.com/DrivingGodJ?tab=repositories)
 
-## 01 / 最近做的东西
+## 01 / 最近做的项目
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DrivingGodJ/DormCast"><img src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/project-dormcast-zh.svg" alt="宿舍之音 · DormCast · 电脑放歌，同一局域网的手机和电脑扫码打开网页收听。主机常驻托盘，统一调整广播音量。" width="440"></a>
-<h3>宿舍之音 · DormCast</h3>
-<p>电脑放歌，同一局域网的手机和电脑扫码打开网页收听。主机常驻托盘，统一调整广播音量。</p>
-<p><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">下载 Windows 版 ↗</a> · <a href="https://github.com/DrivingGodJ/DormCast">源码</a></p>
+  <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-zh.svg" alt="宿舍之音 · DormCast" width="440"></a></p>
+  <p>连上同一个局域网，手机扫码就能听到电脑的声音。躺在床上也能切歌、调音量。</p>
+  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">下载 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/DormCast">源码</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/project-gateway-zh.svg" alt="WorkBuddy QQ Agent 网关 · 让“赛博群友”接住 QQ 群聊与私聊里的任务，整理大学群通知；网页面板显示进展，管理会话与订阅。" width="440"></a>
-<h3>WorkBuddy QQ Agent 网关</h3>
-<p>让“赛博群友”接住 QQ 群聊与私聊里的任务，整理大学群通知；网页面板显示进展，管理会话与订阅。</p>
-<p><a href="https://www.bilibili.com/video/BV1QnpP69EHE/">演示视频 ↗</a> · <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">源码</a></p>
+  <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-zh.svg" alt="WorkBuddy QQ Agent 网关" width="440"></a></p>
+  <p>让 WorkBuddy 在 QQ 里读文件、听语音。用桌面端订阅班群通知，汇总后发到私聊。</p>
+  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">下载 ↗</a> · <a href="https://www.bilibili.com/video/BV1QnpP69EHE/">演示</a></strong> · <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">源码</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DrivingGodJ/nsfz-campus-gallery"><img src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/project-campus-zh.svg" alt="附中影像 · 把校园照片放进察哈尔路校区的三维地图，按季节、时段和楼层寻找，再回到拍摄者的视角对照。" width="440"></a>
-<h3>附中影像</h3>
-<p>把校园照片放进察哈尔路校区的三维地图，按季节、时段和楼层寻找，再回到拍摄者的视角对照。</p>
-<p><a href="https://drivinggodj.github.io/nsfz-campus-gallery/">走进校园 ↗</a> · <a href="https://github.com/DrivingGodJ/nsfz-campus-gallery">源码</a></p>
+  <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-zh.svg" alt="WordDrill · 单词训练器" width="440"></a></p>
+  <p>先回想词义，再看选项。认熟的词再练拼写，靠提示答对的词留到下次复习。</p>
+  <p><strong><a href="https://drivinggodj.github.io/word-drill/">开始练习 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/word-drill">源码</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/project-shiguang-zh.svg" alt="拾光 · B站收藏时光机 · 把 B站公开收藏夹变成按日期翻看的时间线，加上搜索、随机回忆和“那年今日”。" width="440"></a>
-<h3>拾光 · B站收藏时光机</h3>
-<p>把 B站公开收藏夹变成按日期翻看的时间线，加上搜索、随机回忆和“那年今日”。</p>
-<p><a href="https://drivinggodj.github.io/shiguang-memory/">翻翻收藏 ↗</a> · <a href="https://github.com/DrivingGodJ/shiguang-memory">源码</a></p>
+  <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-zh.svg" alt="拾光 · B 站收藏时光机" width="440"></a></p>
+  <p>把 B 站公开收藏夹按日期排开。可以找某天存的视频，也能随机翻出四条旧收藏。</p>
+  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">翻翻收藏 ↗</a></strong> · <a href="https://github.com/DrivingGodJ/shiguang-memory">源码</a></p>
 </td>
 </tr>
 </table>
 
 ## 02 / 镜头里的生活
 
+### 附中影像
+
+我把母校的照片标在了察哈尔路校区的三维地图上。点开照片，选「进入照片视角」，就能回到当时的机位。
+
+<p align="center">
+<a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=b49bea6d-af0a-4087-9793-0f1ad8ccc667&amp;view=#gh-light-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/b49bea6d-af0a-4087-9793-0f1ad8ccc667/preview.webp" alt="林荫道，在三维地图查看拍摄位置" width="32%"></a><a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=7e0afd3e-1706-41d8-a2a9-787ba6b1094c&amp;view=#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/7e0afd3e-1706-41d8-a2a9-787ba6b1094c/preview.webp" alt="雨天的伞，在三维地图查看拍摄位置" width="32%"></a>
+<a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=9ed7bfd4-676f-45c8-a1b8-103e367f78d1&amp;view=#gh-light-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/9ed7bfd4-676f-45c8-a1b8-103e367f78d1/preview.webp" alt="楼梯间的光，在三维地图查看拍摄位置" width="32%"></a><a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=5e41f64f-b5b3-4a25-8a29-4f13090d3d87&amp;view=#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/5e41f64f-b5b3-4a25-8a29-4f13090d3d87/preview.webp" alt="傍晚的教室，在三维地图查看拍摄位置" width="32%"></a>
+<a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=252d968f-08a5-4ec9-9d27-c52017da3348&amp;view=#gh-light-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/252d968f-08a5-4ec9-9d27-c52017da3348/preview.webp" alt="蓝天下的教学楼，在三维地图查看拍摄位置" width="32%"></a><a href="https://drivinggodj.github.io/nsfz-campus-gallery/#photo=ac1241e5-055d-45e0-973a-d624777be016&amp;view=#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/DrivingGodJ/nsfz-campus-media/6fae5362af6d5ecc70d86161318b646b96182fc1/media/ac1241e5-055d-45e0-973a-d624777be016/preview.webp" alt="夕阳下的连廊，在三维地图查看拍摄位置" width="32%"></a>
+</p>
+
+**[走进校园 ↗](https://drivinggodj.github.io/nsfz-campus-gallery/)** · [地图源码](https://github.com/DrivingGodJ/nsfz-campus-gallery)
+
+### 视频选集
+
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="半个暑假的桌面改造 ↗" width="290"></a>
-<p><strong><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">半个暑假的桌面改造 ↗</a></strong></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="校园 + 调色 = ↗" width="290"></a>
-<p><strong><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">校园 + 调色 = ↗</a></strong></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="什么毕业视频的后劲这么大？ ↗" width="290"></a>
-<p><strong><a href="https://www.bilibili.com/video/BV139jB6BELL/">什么毕业视频的后劲这么大？ ↗</a></strong></p>
-</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="半个暑假的桌面改造" width="290"></a><br><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">半个暑假的桌面改造</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="校园 + 调色 =" width="290"></a><br><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">校园 + 调色 =</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="什么毕业视频的后劲这么大？" width="290"></a><br><a href="https://www.bilibili.com/video/BV139jB6BELL/">什么毕业视频的后劲这么大？</a></td>
 </tr>
 </table>
 
@@ -69,8 +66,12 @@
 ## 03 / 手头的工具
 
 <table>
-<tr><td>摄影&amp;设计</td><td><img alt="Lightroom" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-lightroom.svg" height="28"> <img alt="Luminar" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-luminar.svg" height="28"> <img alt="Photoshop" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-photoshop.svg" height="28"></td></tr>
-<tr><td>视频剪辑与调色</td><td><img alt="DaVinci Resolve" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-davinciresolve.svg" height="28"></td></tr>
-<tr><td>三维建模</td><td><img alt="Rhino" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-rhinoceros.svg" height="28"> <img alt="Blender" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-blender.svg" height="28"> <img alt="Alias" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-alias.svg" height="28"></td></tr>
-<tr><td>开发与版本管理</td><td><img alt="Codex" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-codex.svg" height="28"> <img alt="Git" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-git.svg" height="28"> <img alt="GitHub" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-github.svg" height="28"></td></tr>
+<tr>
+<td width="440" valign="top"><strong>摄影&amp;设计</strong><br><img alt="Lightroom" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-lightroom.svg" height="31"> <img alt="Luminar" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-luminar.svg" height="31"> <img alt="Photoshop" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-photoshop.svg" height="31"></td>
+<td width="440" valign="top"><strong>剪辑与调色</strong><br><img alt="DaVinci Resolve" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-davinciresolve.svg" height="31"></td>
+</tr>
+<tr>
+<td width="440" valign="top"><strong>三维建模</strong><br><img alt="Rhino" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-rhinoceros.svg" height="31"> <img alt="Blender" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-blender.svg" height="31"> <img alt="Alias" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-alias.svg" height="31"></td>
+<td width="440" valign="top"><strong>开发与版本管理</strong><br><img alt="Codex" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-codex.svg" height="31"> <img alt="Git" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-git.svg" height="31"> <img alt="GitHub" src="https://raw.githubusercontent.com/DrivingGodJ/DrivingGodJ/cdf365c21355d586d59c7055ab73f7df41424310/assets/tool-github.svg" height="31"></td>
+</tr>
 </table>
