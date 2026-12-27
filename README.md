@@ -14,24 +14,24 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-zh.svg" alt="宿舍之音 · DormCast" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-zh.svg" alt="宿舍之音 · DormCast" width="100%"></a></p>
   <p>连上同一个局域网，手机扫码就能听到电脑的声音。躺在床上也能切歌、调音量。</p>
   <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">下载</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/DormCast">源码</a></p>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-zh.svg" alt="WorkBuddy QQ Agent 网关" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-zh.svg" alt="WorkBuddy QQ Agent 网关" width="100%"></a></p>
   <p>WorkBuddy 能读 QQ 文件、听语音。在桌面端订阅班群通知，汇总后发到私聊。</p>
   <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">下载</a>&#8201;·&#8201;<a href="https://www.bilibili.com/video/BV1QnpP69EHE/">演示</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">源码</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-zh.svg" alt="WordDrill · 单词训练器" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-zh.svg" alt="WordDrill · 单词训练器" width="100%"></a></p>
   <p>先回想词义，再看选项。认熟的词再练拼写，靠提示答对的词留到下次复习。</p>
   <p><strong><a href="https://drivinggodj.github.io/word-drill/">开始练习 ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/word-drill">源码</a></p>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-zh.svg" alt="拾光 · B 站收藏时光机" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-zh.svg" alt="拾光 · B 站收藏时光机" width="100%"></a></p>
   <p>把 B 站公开收藏夹按日期排开。可以找某天存的视频，也能随机翻出四条旧收藏。</p>
   <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">翻翻收藏 ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/shiguang-memory">源码</a></p>
 </td>
@@ -56,9 +56,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="半个暑假的桌面改造" width="290"></a><br><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">半个暑假的桌面改造</a></td>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="校园 + 调色 =" width="290"></a><br><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">校园 + 调色 =</a></td>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="什么毕业视频的后劲这么大？" width="290"></a><br><a href="https://www.bilibili.com/video/BV139jB6BELL/">什么毕业视频的后劲这么大？</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="半个暑假的桌面改造" width="100%"></a><br><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">半个暑假的桌面改造</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="校园 + 调色 =" width="100%"></a><br><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">校园 + 调色 =</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="什么毕业视频的后劲这么大？" width="100%"></a><br><a href="https://www.bilibili.com/video/BV139jB6BELL/">什么毕业视频的后劲这么大？</a></td>
 </tr>
 </table>
 

@@ -24,7 +24,6 @@
     </g>
     <text x="62" y="90" fill="var(--sub)" font-size="32" font-weight="600" letter-spacing="1.3">WorkBuddy 网关</text>
     <text x="56" y="194" fill="var(--ink)" font-size="78" letter-spacing="-3" font-weight="750">QQ Agent</text>
-    
     <g transform="translate(649 307) rotate(-10)" stroke="#2c305a" stroke-linejoin="round" stroke-width="6">
       <path d="M-205-42L-33-199Q-10-221 15-205L209-48V149Q209 175 178 175H-181Q-209 174-209 148V-38Z" fill="#675fbf"/>
       <path d="M-200-44L-22-198Q-9-208 10-199L201-46L14 90H-26Z" fill="#9083e2" stroke="none"/>

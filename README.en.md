@@ -13,26 +13,26 @@ I graduated from Nanjing Normal University Affiliated High School in 2026 and jo
 <table>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-en.svg" alt="DormCast" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/DormCast"><img src="assets/cover-dormcast-en.svg" alt="DormCast" width="100%"></a></p>
   <p>Scan a QR code on the same Wi-Fi to hear your PC on your phone. Skip tracks or change the volume from bed.</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">App</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/DormCast">Code</a></p>
+  <p><strong><a href="https://github.com/DrivingGodJ/DormCast/releases/latest">Get app</a></strong>&#8202;·&#8202;<a href="https://github.com/DrivingGodJ/DormCast">Code</a></p>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-en.svg" alt="WorkBuddy QQ Agent Gateway" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/cover-gateway-en.svg" alt="WorkBuddy QQ Agent Gateway" width="100%"></a></p>
   <p>WorkBuddy reads files and voice notes in QQ. Subscribe in the desktop app to get class updates in a private chat.</p>
-  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">App</a>&#8201;·&#8201;<a href="https://www.bilibili.com/video/BV1QnpP69EHE/">Demo</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">Code</a></p>
+  <p><strong><a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest">Get</a>&#8202;·&#8202;<a href="https://www.bilibili.com/video/BV1QnpP69EHE/">Demo</a></strong>&#8202;·&#8202;<a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-en.svg" alt="WordDrill" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/cover-worddrill-en.svg" alt="WordDrill" width="100%"></a></p>
   <p>Recall a word before seeing the choices, then spell it. Words you needed hints for come back for review.</p>
-  <p><strong><a href="https://drivinggodj.github.io/word-drill/">Practice ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/word-drill">Code</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/word-drill/">Practice ↗</a></strong>&#8202;·&#8202;<a href="https://github.com/DrivingGodJ/word-drill">Code</a></p>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-en.svg" alt="Shiguang" width="440"></a></p>
+  <p><a href="https://github.com/DrivingGodJ/shiguang-memory"><img src="assets/cover-shiguang-en.svg" alt="Shiguang" width="100%"></a></p>
   <p>Find videos in a public Bilibili collection by the day you saved them, or rediscover four at random.</p>
-  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">Explore ↗</a></strong>&#8201;·&#8201;<a href="https://github.com/DrivingGodJ/shiguang-memory">Code</a></p>
+  <p><strong><a href="https://drivinggodj.github.io/shiguang-memory/">Explore ↗</a></strong>&#8202;·&#8202;<a href="https://github.com/DrivingGodJ/shiguang-memory">Code</a></p>
 </td>
 </tr>
 </table>
@@ -55,9 +55,9 @@ I pinned my photos to a 3D map of the Chaha’er Road campus. Open a photo and s
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="Desk makeover" width="290"></a><br><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">Desk makeover</a></td>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="Campus colors" width="290"></a><br><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">Campus colors</a></td>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="Graduation film" width="290"></a><br><a href="https://www.bilibili.com/video/BV139jB6BELL/">Graduation film</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/"><img src="assets/video-desk.webp" alt="Desk makeover" width="100%"></a><br><a href="https://www.bilibili.com/video/BV1sfgS6GEhy/">Desk makeover</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1X91BYJEoC/"><img src="assets/video-campus.webp" alt="Campus colors" width="100%"></a><br><a href="https://www.bilibili.com/video/BV1X91BYJEoC/">Campus colors</a></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV139jB6BELL/"><img src="assets/video-graduation.webp" alt="Graduation film" width="100%"></a><br><a href="https://www.bilibili.com/video/BV139jB6BELL/">Graduation film</a></td>
 </tr>
 </table>
 
