@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
+  <title id="title">DormCast · 宿舍之音</title>
+  <defs>
+    <linearGradient id="field" x1=".25" x2=".96" y1=".7" y2=".15"><stop stop-color="var(--paper)"/><stop offset="1" stop-color="var(--wall)"/></linearGradient>
+    <radialGradient id="cast"><stop stop-color="var(--shadow)" stop-opacity=".35"/><stop offset=".68" stop-color="var(--shadow)" stop-opacity=".14"/><stop offset="1" stop-color="var(--shadow)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sides" gradientUnits="userSpaceOnUse" x1="-360" x2="294"><stop stop-color="var(--edge)" stop-opacity="0"/><stop offset=".34" stop-color="var(--edge)"/><stop offset=".73" stop-color="var(--edge)"/><stop offset="1" stop-color="var(--edge)" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bevel"><stop stop-color="var(--shadow)"/><stop offset=".3" stop-color="var(--edge)"/><stop offset="1" stop-color="var(--shadow)"/></linearGradient>
+    <linearGradient id="steel" x1=".3" x2=".88" y1=".1" y2=".96"><stop stop-color="var(--ice)"/><stop offset=".3" stop-color="var(--tint2)"/><stop offset=".62" stop-color="var(--ice)"/><stop offset="1" stop-color="var(--edge)"/></linearGradient>
+    <linearGradient id="glint"><stop stop-color="var(--ice)" stop-opacity=".16"/><stop offset=".28" stop-color="var(--ice)" stop-opacity=".62"/><stop offset=".64" stop-color="var(--ice)" stop-opacity=".04"/><stop offset="1" stop-color="var(--ice)" stop-opacity=".67"/></linearGradient>
+    <linearGradient id="vinyl" x1=".13" x2="1" y2=".58"><stop stop-color="var(--edge)"/><stop offset=".62" stop-color="var(--deep)"/><stop offset="1" stop-color="var(--shadow)"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="244" rx="12"/></clipPath>
+  </defs>
+  <style>
+:root{--ink:#213339;--muted:#425e65;--paper:#f3f6f5;--wall:#dde8e7;--edge:#54777d;--shadow:#24464d;--deep:#1e393e;--white:#ffffff;--ice:#e5f2ef;--label:#a3d3c9;--accent:#4c9890;--sun:#fff6db;--warm:#efdcc6;--foam:#fcfcf9;--foam2:#c8dbd8;--tint:#bbd8d6;--tint2:#88b0ae}
+@media(prefers-color-scheme:dark){:root{--ink:#eff5f3;--muted:#b1c6c7;--paper:#131d23;--wall:#223840;--edge:#6d959d;--shadow:#030f14;--deep:#10252b;--white:#ffffff;--ice:#d9f3f3;--label:#9cc6be;--accent:#85c5ba;--sun:#ffe9ca;--warm:#c7a58e;--foam:#3e565b;--foam2:#263a41;--tint:#a6c9c7;--tint2:#648f92}}
+
+    .type{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif;fill:var(--ink)}
+    .name{font-size:62px;font-weight:550;letter-spacing:-2.2px}
+    .tag{font-size:26px;letter-spacing:1.7px;fill:var(--muted)}
+    @media(max-width:540px){.name{font-size:83px}.tag{transform:translateY(17px);font-size:42px}}
+    .spin{animation:turn 23s linear infinite}
+    .audio path{transform-box:fill-box;transform-origin:center;animation:pulse 8s ease-in-out infinite}
+    .tonearm{transform-origin:142px -55px;animation:play 23s ease-in-out infinite}
+    @keyframes play{0%,100%{transform:rotate(-1deg)}68%{transform:rotate(4deg)}}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{transform:scaleY(.46)}23%,78%{transform:scaleY(.95)}50%{transform:scaleY(.56)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="244" fill="url(#field)"/>
+    <g transform="translate(907 120)">
+      <g stroke="url(#sides)" stroke-width="3" stroke-linecap="round" opacity=".46" class="audio"><path d="M-360.0 -4.0v8.0" style="animation-delay:-0.00s;animation-duration:7.00s"/><path d="M-348.4 -4.0v8.0" style="animation-delay:-0.16s;animation-duration:7.54s"/><path d="M-336.8 -4.0v8.0" style="animation-delay:-0.32s;animation-duration:8.08s"/><path d="M-325.2 -14.5v28.9" style="animation-delay:-0.48s;animation-duration:8.62s"/><path d="M-313.6 -18.4v36.8" style="animation-delay:-0.64s;animation-duration:9.16s"/><path d="M-302.0 -6.2v12.3" style="animation-delay:-0.80s;animation-duration:7.00s"/><path d="M-290.4 -11.7v23.3" style="animation-delay:-0.96s;animation-duration:7.54s"/><path d="M-278.8 -32.1v64.1" style="animation-delay:-1.12s;animation-duration:8.08s"/><path d="M-267.2 -29.1v58.3" style="animation-delay:-1.28s;animation-duration:8.62s"/><path d="M-255.6 -12.1v24.3" style="animation-delay:-1.44s;animation-duration:9.16s"/><path d="M-244.0 -8.9v17.8" style="animation-delay:-1.60s;animation-duration:7.00s"/><path d="M-232.4 -8.8v17.5" style="animation-delay:-1.76s;animation-duration:7.54s"/><path d="M-220.8 -1.7v3.4" style="animation-delay:-1.92s;animation-duration:8.08s"/><path d="M-209.2 -1.8v3.5" style="animation-delay:-2.08s;animation-duration:8.62s"/><path d="M-197.6 -12.8v25.6" style="animation-delay:-2.24s;animation-duration:9.16s"/><path d="M-186.0 -20.4v40.9" style="animation-delay:-2.40s;animation-duration:7.00s"/><path d="M-174.4 -16.2v32.3" style="animation-delay:-2.56s;animation-duration:7.54s"/><path d="M208.4 -7.6v15.2" style="animation-delay:-7.84s;animation-duration:9.16s"/><path d="M220.0 2.5v-4.9" style="animation-delay:-8.00s;animation-duration:7.00s"/><path d="M231.6 -2.5v5.0" style="animation-delay:-8.16s;animation-duration:7.54s"/><path d="M243.2 -9.4v18.7" style="animation-delay:-8.32s;animation-duration:8.08s"/><path d="M254.8 -11.7v23.5" style="animation-delay:-8.48s;animation-duration:8.62s"/><path d="M266.4 -15.5v30.9" style="animation-delay:-8.64s;animation-duration:9.16s"/><path d="M278.0 -21.6v43.1" style="animation-delay:-8.80s;animation-duration:7.00s"/><path d="M289.6 -16.9v33.8" style="animation-delay:-8.96s;animation-duration:7.54s"/><path d="M301.2 -2.1v4.3" style="animation-delay:-9.12s;animation-duration:8.08s"/><path d="M312.8 -3.1v6.3" style="animation-delay:-9.28s;animation-duration:8.62s"/><path d="M324.4 -18.2v36.3" style="animation-delay:-9.44s;animation-duration:9.16s"/><path d="M336.0 -17.5v35.0" style="animation-delay:-9.60s;animation-duration:7.00s"/><path d="M347.6 -13.3v26.5" style="animation-delay:-9.76s;animation-duration:7.54s"/><path d="M359.2 -28.9v57.7" style="animation-delay:-9.92s;animation-duration:8.08s"/><path d="M370.8 -34.5v69.0" style="animation-delay:-10.08s;animation-duration:8.62s"/></g>
+      <ellipse cx="6" cy="25" rx="178" ry="85" fill="url(#cast)"/>
+      <g transform="scale(1 .63)">
+        <circle cy="11" r="145" fill="var(--edge)"/>
+        <circle cy="5" r="145" fill="url(#bevel)"/>
+        <circle r="145" fill="url(#vinyl)" stroke="var(--edge)" stroke-width="1.65"/>
+        <g fill="none"><circle r="55" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="58" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/><circle r="61" stroke="var(--ice)" stroke-width=".65" opacity="0.17"/><circle r="64" stroke="var(--ice)" stroke-width=".65" opacity="0.21"/><circle r="67" stroke="var(--ice)" stroke-width=".65" opacity="0.24"/><circle r="70" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="73" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/><circle r="76" stroke="var(--ice)" stroke-width=".65" opacity="0.17"/><circle r="79" stroke="var(--ice)" stroke-width=".65" opacity="0.21"/><circle r="82" stroke="var(--ice)" stroke-width=".65" opacity="0.24"/><circle r="85" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="88" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/><circle r="91" stroke="var(--ice)" stroke-width=".65" opacity="0.17"/><circle r="94" stroke="var(--ice)" stroke-width=".65" opacity="0.21"/><circle r="97" stroke="var(--ice)" stroke-width=".65" opacity="0.24"/><circle r="100" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="103" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/><circle r="106" stroke="var(--ice)" stroke-width=".65" opacity="0.17"/><circle r="109" stroke="var(--ice)" stroke-width=".65" opacity="0.21"/><circle r="112" stroke="var(--ice)" stroke-width=".65" opacity="0.24"/><circle r="115" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="118" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/><circle r="121" stroke="var(--ice)" stroke-width=".65" opacity="0.17"/><circle r="124" stroke="var(--ice)" stroke-width=".65" opacity="0.21"/><circle r="127" stroke="var(--ice)" stroke-width=".65" opacity="0.24"/><circle r="130" stroke="var(--ice)" stroke-width=".65" opacity="0.10"/><circle r="133" stroke="var(--ice)" stroke-width=".65" opacity="0.14"/></g>
+        <g class="spin">
+          <path d="M0 0L-142 -22A144 144 0 0 1 -87 -114ZM0 0L142 22A144 144 0 0 1 87 114Z" fill="url(#glint)" opacity=".52"/>
+          <circle r="49" fill="var(--label)" stroke="var(--shadow)" stroke-width="2"/>
+          <circle r="42" stroke="var(--white)" opacity=".48" stroke-width="1.2" fill="none"/>
+          <path d="M-16-23h32m-23 47H7" stroke-width="3" stroke-linecap="round" stroke="var(--shadow)" opacity=".67"/>
+        </g>
+        <circle r="7" fill="var(--shadow)" stroke="var(--white)" stroke-width="2"/>
+      </g>
+      <ellipse cx="142" cy="-48" rx="21" ry="13" fill="var(--edge)"/>
+      <ellipse cx="142" cy="-53" rx="21" ry="13" fill="url(#steel)" stroke="var(--edge)"/>
+      <g class="tonearm" stroke-linecap="round">
+        <path d="M142 -50L164 1Q166 9 160 12L90 47" fill="none" stroke="var(--shadow)" stroke-width="10" opacity=".36"/>
+        <path d="M142 -55L164 -4Q166 4 160 7L90 42" fill="none" stroke="var(--edge)" stroke-width="10"/>
+        <path d="M142 -55L164 -4Q166 4 160 7L90 42" fill="none" stroke="url(#steel)" stroke-width="7"/>
+        <rect x="-.5" width="47" height="18" rx="4" transform="matrix(.92 -.44 .53 .8 63 50)" fill="var(--label)" stroke="var(--edge)" stroke-width="2"/>
+      </g>
+      <ellipse cx="142" cy="-55" rx="9" ry="6" fill="var(--edge)"/>
+    </g>
+    <g class="type">
+      <text x="65" y="118" class="name">DormCast</text>
+      <text x="67" y="172" class="tag">宿舍之音</text>
+    </g>
+  </g>
+</svg>

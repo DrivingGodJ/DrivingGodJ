@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
+  <title id="title">WordDrill · 单词训练器</title>
+  <defs>
+    <linearGradient id="field" x1=".25" x2=".96" y1=".7" y2=".15"><stop stop-color="var(--paper)"/><stop offset="1" stop-color="var(--wall)"/></linearGradient>
+    <radialGradient id="cast"><stop stop-color="var(--shadow)" stop-opacity=".35"/><stop offset=".68" stop-color="var(--shadow)" stop-opacity=".14"/><stop offset="1" stop-color="var(--shadow)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="steel" x1=".3" x2=".88" y1=".1" y2=".96"><stop stop-color="var(--ice)"/><stop offset=".3" stop-color="var(--tint2)"/><stop offset=".62" stop-color="var(--ice)"/><stop offset="1" stop-color="var(--edge)"/></linearGradient>
+    <linearGradient id="tint" x1="0" x2=".64" y2="1"><stop stop-color="var(--tint)"/><stop offset="1" stop-color="var(--tint2)"/></linearGradient>
+    <linearGradient id="foam" x1="0" x2=".84" y2="1"><stop stop-color="var(--foam)"/><stop offset=".54" stop-color="var(--foam)"/><stop offset="1" stop-color="var(--foam2)"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="244" rx="12"/></clipPath>
+  </defs>
+  <style>
+:root{--ink:#213339;--muted:#425e65;--paper:#f3f6f5;--wall:#dde8e7;--edge:#54777d;--shadow:#24464d;--deep:#1e393e;--white:#ffffff;--ice:#e5f2ef;--label:#a3d3c9;--accent:#4c9890;--sun:#fff6db;--warm:#efdcc6;--foam:#fcfcf9;--foam2:#c8dbd8;--tint:#bbd8d6;--tint2:#88b0ae}
+@media(prefers-color-scheme:dark){:root{--ink:#eff5f3;--muted:#b1c6c7;--paper:#131d23;--wall:#223840;--edge:#6d959d;--shadow:#030f14;--deep:#10252b;--white:#ffffff;--ice:#d9f3f3;--label:#9cc6be;--accent:#85c5ba;--sun:#ffe9ca;--warm:#c7a58e;--foam:#3e565b;--foam2:#263a41;--tint:#a6c9c7;--tint2:#648f92}}
+
+    .type{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif;fill:var(--ink)}
+    .name{font-size:62px;font-weight:550;letter-spacing:-2.2px}
+    .tag{font-size:26px;letter-spacing:1.7px;fill:var(--muted)}
+    @media(max-width:540px){.name{font-size:83px}.tag{transform:translateY(17px);font-size:42px}}
+    .pencil{stroke-dasharray:124;animation:mark 10s ease-in-out infinite}
+    .study{animation:rest 10s ease-in-out infinite}
+    @keyframes mark{0%,32%,100%{stroke-dashoffset:0}53%,69%{stroke-dashoffset:124}}
+    @keyframes rest{0%,42%,100%{transform:translate(0,0)}61%,82%{transform:translate(5px,-8px)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="244" fill="url(#field)"/>
+    <g transform="translate(908 119)">
+      <ellipse cx="2" cy="68" rx="174" ry="32" fill="url(#cast)"/>
+      <g transform="translate(-6 -6) rotate(-14) skewX(22) scale(1 .79)">
+        <rect x="-146" y="-57" width="241" height="165" rx="18" fill="url(#steel)" stroke="var(--edge)" stroke-width="1.4"/>
+        <rect x="-124" y="-72" width="241" height="165" rx="18" fill="url(#tint)" stroke="var(--edge)" stroke-width="1.4"/>
+        <g class="study">
+          <rect x="-102" y="-87" width="241" height="165" rx="18" fill="url(#foam)" stroke="var(--edge)" stroke-width="1.4"/>
+          <path d="M-76-57H-6M49-57H112" stroke="var(--edge)" stroke-width="2" opacity=".5"/>
+          <text x="18" y="35" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="89" fill="var(--ink)" text-anchor="middle">Aa</text>
+          <path class="pencil" d="M-41 50Q15 45 78 49" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+    <g class="type">
+      <text x="65" y="118" class="name">WordDrill</text>
+      <text x="67" y="172" class="tag">单词训练器</text>
+    </g>
+  </g>
+</svg>

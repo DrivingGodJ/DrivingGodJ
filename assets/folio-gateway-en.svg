@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
+  <title id="title">QQ Agent · WorkBuddy Gateway</title>
+  <defs>
+    <linearGradient id="field" x1=".25" x2=".96" y1=".7" y2=".15"><stop stop-color="var(--paper)"/><stop offset="1" stop-color="var(--wall)"/></linearGradient>
+    <radialGradient id="cast"><stop stop-color="var(--shadow)" stop-opacity=".35"/><stop offset=".68" stop-color="var(--shadow)" stop-opacity=".14"/><stop offset="1" stop-color="var(--shadow)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sides" gradientUnits="userSpaceOnUse" x1="-360" x2="294"><stop stop-color="var(--edge)" stop-opacity="0"/><stop offset=".34" stop-color="var(--edge)"/><stop offset=".73" stop-color="var(--edge)"/><stop offset="1" stop-color="var(--edge)" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tint" x1="0" x2=".64" y2="1"><stop stop-color="var(--tint)"/><stop offset="1" stop-color="var(--tint2)"/></linearGradient>
+    <linearGradient id="foam" x1="0" x2=".84" y2="1"><stop stop-color="var(--foam)"/><stop offset=".54" stop-color="var(--foam)"/><stop offset="1" stop-color="var(--foam2)"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="244" rx="12"/></clipPath>
+  </defs>
+  <style>
+:root{--ink:#213339;--muted:#425e65;--paper:#f3f6f5;--wall:#dde8e7;--edge:#54777d;--shadow:#24464d;--deep:#1e393e;--white:#ffffff;--ice:#e5f2ef;--label:#a3d3c9;--accent:#4c9890;--sun:#fff6db;--warm:#efdcc6;--foam:#fcfcf9;--foam2:#c8dbd8;--tint:#bbd8d6;--tint2:#88b0ae}
+@media(prefers-color-scheme:dark){:root{--ink:#eff5f3;--muted:#b1c6c7;--paper:#131d23;--wall:#223840;--edge:#6d959d;--shadow:#030f14;--deep:#10252b;--white:#ffffff;--ice:#d9f3f3;--label:#9cc6be;--accent:#85c5ba;--sun:#ffe9ca;--warm:#c7a58e;--foam:#3e565b;--foam2:#263a41;--tint:#a6c9c7;--tint2:#648f92}}
+
+    .type{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif;fill:var(--ink)}
+    .name{font-size:62px;font-weight:550;letter-spacing:-2.2px}
+    .tag{font-size:26px;letter-spacing:.4px;fill:var(--muted)}
+    @media(max-width:540px){.name{font-size:83px}.tag{transform:translateY(17px);font-size:42px}}
+    .reply circle{animation:respond 6.4s ease-in-out infinite}
+    .reply circle:nth-child(2){animation-delay:.28s}
+    .reply circle:last-child{animation-delay:.56s}
+    @keyframes respond{0%,30%,100%{transform:translateY(0);opacity:.9}14%{transform:translateY(-8px);opacity:.5}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="244" fill="url(#field)"/>
+    <g transform="translate(903 119)">
+      <ellipse cx="6" cy="76" rx="173" ry="21" fill="url(#cast)"/>
+      <path d="M-368 21H-9M117 21H306" stroke="url(#sides)" stroke-width="1.9" stroke-dasharray="3 10" stroke-linecap="round" fill="none"/>
+      <g transform="translate(-130 -27) skewY(-17)">
+        <path id="msg" d="M0 -16Q0 -35 20 -35H145Q164 -35 164 -16V48Q164 66 145 66H65L29 95V66H20Q0 66 0 48Z" fill="url(#foam)" stroke="var(--edge)" stroke-width="1.5"/>
+        <path d="M26 -3H119M26 16H95M26 35H74" stroke-width="5" stroke="var(--edge)" stroke-linecap="round" opacity=".65"/>
+      </g>
+      <g transform="translate(-15 -53) skewY(15)">
+        <path d="M0 20Q0 0 20 0H137Q157 0 157 20V76Q157 96 137 96H123V124L86 96H20Q0 96 0 76Z" fill="url(#tint)" stroke="var(--edge)" stroke-width="1.6"/>
+        <g fill="var(--deep)" class="reply">
+          <circle cx="45" cy="48" r="8.5"/><circle cx="78" cy="48" r="8.5"/><circle cx="111" cy="48" r="8.5"/>
+        </g>
+      </g>
+    </g>
+    <g class="type">
+      <text x="65" y="118" class="name">QQ Agent</text>
+      <text x="67" y="172" class="tag">WorkBuddy Gateway</text>
+    </g>
+  </g>
+</svg>
