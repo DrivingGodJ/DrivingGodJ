@@ -4,8 +4,8 @@
   <img src="assets/lake-en.svg" width="100%" alt="DGJ · I love photography, film and code.">
 </p>
 
-I study **Industrial Design 3+1** at Nanjing University of Science and Technology. I graduated from NSFZ in 2026.<br>
-I photograph campus life and my travels. I built DormCast so my roommates and I could listen to music together.
+I graduated from NSFZ in 2026 and now study **Industrial Design 3+1** at Nanjing University of Science and Technology.<br>
+I like photographing everyday life on campus and take my camera along when I travel.
 
 [Bilibili](https://space.bilibili.com/406960195) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o) · [Repos](https://github.com/DrivingGodJ?tab=repositories)
 

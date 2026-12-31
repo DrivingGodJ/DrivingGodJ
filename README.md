@@ -4,8 +4,8 @@
   <img src="assets/lake-zh.svg" width="100%" alt="DGJ · 喜欢摄影，也拍视频、做软件。">
 </p>
 
-南京理工大学 **工业设计3+1专业** 在读，南师附中 2026 届毕业。<br>
-平时拍校园，旅行也带着相机。想和室友一起听歌，就写了 DormCast。
+2026 年毕业于南师附中，现就读于南京理工大学 **工业设计3+1专业**。<br>
+平时喜欢拍校园里的日常，旅行时也会带上相机。
 
 [B 站](https://space.bilibili.com/406960195) · [小红书](https://www.xiaohongshu.com/user/profile/6a3cf7f7000000000f038401) · [抖音](https://www.douyin.com/user/MS4wLjABAAAA9_Z1Ybu7LalEW02TiBgTh5NdPN6kuqs6DcuEVvkcsYPg_iHtSoNFdLeSCI9opp5o) · [全部仓库](https://github.com/DrivingGodJ?tab=repositories)
 
