@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title">
-  <title id="title">QQ Agent · WorkBuddy 网关</title>
+  <title id="title">QQ Agent · WorkBuddy 与豆包双版本 QQ 网关</title>
   <defs>
     <linearGradient id="field" x1=".25" x2=".96" y1=".7" y2=".15"><stop stop-color="var(--paper)"/><stop offset="1" stop-color="var(--wall)"/></linearGradient>
     <radialGradient id="cast"><stop stop-color="var(--shadow)" stop-opacity=".35"/><stop offset=".68" stop-color="var(--shadow)" stop-opacity=".14"/><stop offset="1" stop-color="var(--shadow)" stop-opacity="0"/></radialGradient>
@@ -40,7 +40,7 @@
     </g>
     <g class="type">
       <text x="65" y="118" class="name">QQ Agent</text>
-      <text x="67" y="172" class="tag">WorkBuddy 网关</text>
+      <text x="67" y="172" class="tag">WorkBuddy / 豆包</text>
     </g>
   </g>
 </svg>

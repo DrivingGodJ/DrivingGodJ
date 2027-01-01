@@ -27,11 +27,12 @@
 [下载](https://github.com/DrivingGodJ/DormCast/releases/latest) · [源码](https://github.com/DrivingGodJ/DormCast)
 
 <p>
-  <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/folio-gateway-zh.svg" alt="QQ Agent · WorkBuddy 网关" width="100%"></a>
+  <img src="assets/folio-gateway-zh.svg" alt="QQ Agent · WorkBuddy 与豆包双版本 QQ 网关" width="100%">
 </p>
 
-WorkBuddy 能读 QQ 文件、听语音。我用它订阅班群通知，在私聊里看汇总。<br>
-[下载](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest) · [演示](https://www.bilibili.com/video/BV1QnpP69EHE/) · [源码](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway)
+我用它订阅班群通知，在 QQ 私聊里看汇总。老师用文件或语音布置作业时，我可以直接问「最晚哪天交？」<br>
+**WorkBuddy 版**　[下载](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest) · [源码](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway) · [演示](https://www.bilibili.com/video/BV1QnpP69EHE/)<br>
+**豆包版**　[下载](https://github.com/DrivingGodJ/doubao-qq-agent-gateway/releases/latest) · [源码](https://github.com/DrivingGodJ/doubao-qq-agent-gateway)
 
 <p>
   <a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/folio-worddrill-zh.svg" alt="WordDrill · 单词训练器" width="100%"></a>

@@ -27,11 +27,12 @@ On the same Wi-Fi, scan a QR code to hear your PC on your phone. Skip tracks or 
 [Download](https://github.com/DrivingGodJ/DormCast/releases/latest) · [Code](https://github.com/DrivingGodJ/DormCast)
 
 <p>
-  <a href="https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway"><img src="assets/folio-gateway-en.svg" alt="QQ Agent · WorkBuddy Gateway" width="100%"></a>
+  <img src="assets/folio-gateway-en.svg" alt="QQ Agent · QQ gateways for WorkBuddy and Doubao" width="100%">
 </p>
 
-WorkBuddy reads QQ files and voice messages. I subscribe to my class chats and get a private digest of announcements.<br>
-[Download](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest) · [Demo](https://www.bilibili.com/video/BV1QnpP69EHE/) · [Code](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway)
+I use this QQ gateway to get a private digest of class announcements. Whether the assignment comes as a file or a voice message, I can just ask, “When’s it due?”<br>
+**WorkBuddy** · [Download](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/releases/latest) · [Code](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway/blob/main/README.en.md) · [Demo](https://www.bilibili.com/video/BV1QnpP69EHE/)<br>
+**Doubao** · [Download](https://github.com/DrivingGodJ/doubao-qq-agent-gateway/releases/latest) · [Code](https://github.com/DrivingGodJ/doubao-qq-agent-gateway/blob/main/README.en.md)
 
 <p>
   <a href="https://github.com/DrivingGodJ/word-drill"><img src="assets/folio-worddrill-en.svg" alt="WordDrill · Vocabulary practice" width="100%"></a>
